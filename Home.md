@@ -14,3 +14,8 @@ The package we added in this assignmen and we will explain in detail about is **
 * _ClientThread_ - the main class which connect the other classes.
 * _MyGameGUI_ - the GUI class which paint our 'game board'.
 * _KML_Logger_ - the class that exports to KML file.
+
+##### Libraries
+
+* java-json.jar
+* GameServer_v0.27.jar
