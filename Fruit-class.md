@@ -17,3 +17,9 @@ Object variables:
 * _**public edge_data getEdge()**_: returns the edge which this fruit is sitting on.
 * _**public void setEdge(edge_data e)**_: set edge to this fruit.
 * _**public boolean equals(Object obj)**_: equals by position, returns true if and only if obj has the same position.
+
+#### Example:
+```java
+String s = "{\"Fruit\":{\"value\":12.882602416683653,\"type\":-1,\"pos\":\"3.540871211267338,351.21254547257587,0.0\"}}";
+Fruit f = new Fruit(s);
+```
