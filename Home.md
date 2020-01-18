@@ -4,6 +4,7 @@
 
 The main purpose of this assignment is develop a logic to a game which in a group of robots need to collect fruits as many as possible on a wighted graph.  
 To develop this game we used previous assignment. (More details about that assignment can be found  [here](https://github.com/alonshlomi/OOP-hw2) )  
+
 The package we added in this assignmen and we will explain in detail about is **gameClient** package.  
 **gameClient** package contains to following classes:  
 * _Fruit_ - which represents a single fruit in game.
