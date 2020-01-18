@@ -1,5 +1,5 @@
 # AutoGame class 
-This class is the auto-play thread implements a basic algorithim for collection fruits.
+This class is the auto-play thread implements a basic algorithim for collection fruits.  
 Exteneds _Thread_ class.  
 
 Object variables:
